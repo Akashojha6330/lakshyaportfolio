@@ -105,7 +105,7 @@ function App() {
                 <a href="/Lakshay_CV.pdf" download="Lakshay_CV.pdf" className="btn btn-outline" style={{ display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
                   <Download size={18} /> Download CV
                 </a>
-                <a href="mailto:lakshaybh156@gmail.com" className="btn btn-outline">Contact Me</a>
+                <a href="#contact" className="btn btn-outline">Contact Me</a>
               </div>
               <div className="social-links">
                 <a href="https://github.com/Lakshay156" target="_blank" rel="noopener noreferrer" className="social-icon">
@@ -392,9 +392,11 @@ function App() {
               </div>
               <div style={{display: 'flex', alignItems: 'center', justifyContent: 'center'}}>
                 <motion.a 
-                  href="mailto:lakshaybh156@gmail.com" 
+                  href="https://mail.google.com/mail/?view=cm&fs=1&to=lakshaybh156@gmail.com&su=Hello%20Lakshay!"
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className="btn btn-primary" 
-                  style={{padding: "1.5rem 3rem", fontSize: "1.25rem"}}
+                  style={{padding: "1.5rem 3rem", fontSize: "1.25rem", textDecoration: "none", color: "#000"}}
                   whileHover={{ scale: 1.05 }}
                   whileTap={{ scale: 0.95 }}
                 >
